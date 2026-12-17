@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+
+# Local vector database
+db/
+
+# Personal documents
+data/documents/pdf/
+data/documents/markdown/
+
+# Local portfolio profile
+/data/portfolio.local.json
+
+# Streamlit
+.streamlit/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

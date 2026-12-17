@@ -1,0 +1,24 @@
+from pathlib import Path
+
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+
+PDF_DIR = ROOT_DIR / "data" / "documents" / "pdf"
+MARKDOWN_DIR = ROOT_DIR / "data" / "documents" / "markdown"
+
+FAISS_DB_DIR = ROOT_DIR / "db" / "faiss"
+FAISS_INDEX_NAME = "rag_index"
+
+OLLAMA_LLM_MODEL = "llama3.1:latest"
+OLLAMA_EMBEDDING_MODEL = "qwen3-embedding:0.6b"
+
+CHUNK_SIZE = 900
+CHUNK_OVERLAP = 150
+PARENT_CHUNK_SIZE = 2_200
+PARENT_CHUNK_OVERLAP = 200
+CONTEXT_WINDOW_CHARS = 250
+RETRIEVAL_K = 7
+HYBRID_CANDIDATE_K = 30
+RERANK_CANDIDATE_K = 12
+RERANK_MAX_CHARS_PER_DOCUMENT = 700
+RERANKER_MODEL = OLLAMA_LLM_MODEL
